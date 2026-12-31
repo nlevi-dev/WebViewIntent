@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">WebViewIntent</string>
+    <string name="settings">Settings</string>
+    <string name="setting_clear_on_exit">Clear all user data on exit</string>
+    <string name="setting_ad_block">Block ads &amp; trackers</string>
+    <string name="update_blocklist">Update blocklist</string>
+    <string name="close">Close</string>
+    <string name="blocklist_downloading">Downloading ad blocklist…</string>
+    <string name="blocklist_ready">Ad blocklist loaded (%1$d domains)</string>
+    <string name="blocklist_failed">Ad blocklist download failed</string>
 </resources>
